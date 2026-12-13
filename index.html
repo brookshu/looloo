@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Bag Shop</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1c2420; --chalk:#eceee8; --moss:#4b5a3c; --brass:#b08d3c; --thread:#c23b2a;
+  --head:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
+  --body:"Instrument Sans","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+body{background:var(--chalk);color:var(--ink);font:17px/1.6 var(--body)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--thread);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.logo{font:800 1.4rem var(--head);text-decoration:none}
+nav a{margin-left:24px;text-decoration:none;font-weight:600}
+nav a:hover{text-decoration:underline}
+
+.hero{background:var(--moss);color:var(--chalk);padding:72px 0 88px}
+.hero .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:center}
+h1{font:800 clamp(2.6rem,6vw,4.6rem)/1 var(--head);letter-spacing:-.02em}
+.hero p{margin:20px 0 32px;max-width:34ch;font-size:1.15rem}
+.btn{display:inline-block;background:var(--chalk);color:var(--ink);padding:14px 28px;font-weight:600;text-decoration:none;border-radius:4px}
+.btn:hover{background:var(--brass)}
+/* a bag drawn in CSS: placeholder until you add real photos */
+.bag{position:relative;aspect-ratio:4/5;display:flex;align-items:flex-end;justify-content:center}
+.bag i{position:absolute;bottom:0;width:78%;height:72%;background:var(--c,var(--brass));border-radius:6px 6px 14px 14px;
+  outline:2px dashed rgba(255,255,255,.55);outline-offset:-12px}
+.bag b{position:absolute;bottom:62%;width:38%;height:26%;border:10px solid var(--ink);border-bottom:0;border-radius:90px 90px 0 0}
+.hero .bag b{border-color:var(--chalk)}
+
+.shop{padding:72px 0}
+h2{font:800 2rem var(--head);letter-spacing:-.01em;margin-bottom:8px}
+.sub{margin-bottom:36px;max-width:52ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:32px 24px}
+.item .bag{background:#dfe2da;border-radius:6px;padding:0}
+.item h3{font:600 1.05rem var(--body);margin-top:12px}
+.item span{color:#566057}
+
+.note{background:var(--ink);color:var(--chalk);padding:48px 0}
+.note p{max-width:52ch}
+footer{padding:28px 0;font-size:.9rem;color:#566057}
+
+@media(max-width:700px){
+  .hero .wrap{grid-template-columns:1fr}
+  .hero .bag{max-width:240px}
+  nav a{margin-left:16px}
+}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <a class="logo" href="#">Your Bag Shop</a>
+  <nav><a href="#shop">Shop</a><a href="#about">About</a></nav>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Bags built to be carried every day.</h1>
+      <p>Totes, backpacks, and crossbody bags in sturdy materials, stitched to last.</p>
+      <a class="btn" href="#shop">Shop bags</a>
+    </div>
+    <div class="bag" aria-hidden="true"><b></b><i style="--c:var(--brass)"></i></div>
+  </div>
+</section>
+
+<section class="shop" id="shop">
+  <div class="wrap">
+    <h2>Shop bags</h2>
+    <p class="sub">Placeholder products. Shopify will fill this section with your real catalog.</p>
+    <!-- SHOPIFY: replace this grid with your Shopify Buy Button embed or Storefront API products -->
+    <div class="grid">
+      <a class="item" href="#"><div class="bag" aria-hidden="true"><b></b><i style="--c:var(--moss)"></i></div><h3>Everyday Tote</h3><span>$00</span></a>
+      <a class="item" href="#"><div class="bag" aria-hidden="true"><b></b><i style="--c:var(--thread)"></i></div><h3>Daypack</h3><span>$00</span></a>
+      <a class="item" href="#"><div class="bag" aria-hidden="true"><b></b><i style="--c:var(--ink)"></i></div><h3>Crossbody</h3><span>$00</span></a>
+      <a class="item" href="#"><div class="bag" aria-hidden="true"><b></b><i style="--c:var(--brass)"></i></div><h3>Weekender</h3><span>$00</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="note" id="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <p>Tell people who makes these bags and why. Two or three plain sentences is enough.</p>
+  </div>
+</section>
+
+<footer class="wrap">&copy; 2026 Your Bag Shop</footer>
+</body>
+</html>
